@@ -1,10 +1,11 @@
+mexui will no longer be worked on (December 2026), use **RML** instead which is basically **HTML** and **CSS**.
+https://wiki.gtaconnected.com/Client/Functions#RML_Document_Functions
+
+
+# mexui
 mexui - a UI API/GUI for GTA:Connected.
 
 Free to use.
-
-I recommend waiting for GTA:Connected to add support for partical/full HTML/CSS support for GUIs instead of using this resource.
-
-This resource is just for if you need GUIs right now.
 
 # Window
 `mexui.window(x, y, w, h, title, styles);`
